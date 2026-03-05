@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<title>Guía de Conexión del Case</title>
+<link rel="stylesheet" href="diseño.css">
+</head>
+
+<body>
+
+<header>
+
+<h1>GUÍA DE CONEXIÓN DEL COMPUTADOR</h1>
+<p>Aprende paso a paso cómo conectar correctamente los dispositivos al case</p>
+
+</header>
+
+
+<nav>
+
+<a href="#mouse">Mouse</a>
+<a href="#teclado">Teclado</a>
+<a href="#monitor">Monitor</a>
+<a href="#energia">Energía</a>
+<a href="#problemas">Solución de Problemas</a>
+
+</nav>
+
+
+<section class="contenedor">
+
+
+<div class="tarjeta" id="mouse">
+
+<h2>Mouse</h2>
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/3b/Computer_mouse.jpg">
+
+<p>
+El mouse permite controlar el cursor y seleccionar elementos en la pantalla.
+</p>
+
+<button onclick="mostrar('pasosMouse')">Ver pasos</button>
+
+<div class="ventana" id="pasosMouse">
+
+<h3>Pasos para conectar el mouse</h3>
+
+<ol>
+
+<li>Ubicar los puertos USB del case.</li>
+
+<li>Tomar el cable USB del mouse.</li>
+
+<li>Insertar el cable en el puerto USB.</li>
+
+<li>Esperar unos segundos mientras el sistema lo detecta.</li>
+
+<li>Mover el mouse para verificar que funciona correctamente.</li>
+
+</ol>
+
+</div>
+
+</div>
+
+
+<div class="tarjeta" id="teclado">
+
+<h2>Teclado</h2>
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/22/Computer_keyboard.jpg">
+
+<p>
+El teclado permite escribir texto y ejecutar comandos en el computador.
+</p>
+
+<button onclick="mostrar('pasosTeclado')">Ver pasos</button>
+
+<div class="ventana" id="pasosTeclado">
+
+<h3>Pasos para conectar el teclado</h3>
+
+<ol>
+
+<li>Buscar un puerto USB libre.</li>
+
+<li>Tomar el cable del teclado.</li>
+
+<li>Insertarlo en el puerto USB.</li>
+
+<li>Esperar que el sistema lo reconozca.</li>
+
+<li>Probar presionando algunas teclas.</li>
+
+</ol>
+
+</div>
+
+</div>
+
+
+<div class="tarjeta" id="monitor">
+
+<h2>Monitor</h2>
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/76/HDMI_Connector.jpg">
+
+<p>
+El monitor permite visualizar toda la información del computador.
+</p>
+
+<button onclick="mostrar('pasosMonitor')">Ver pasos</button>
+
+<div class="ventana" id="pasosMonitor">
+
+<h3>Pasos para conectar el monitor</h3>
+
+<ol>
+
+<li>Ubicar el puerto HDMI o VGA en la parte trasera del case.</li>
+
+<li>Tomar el cable del monitor.</li>
+
+<li>Insertar el cable en el puerto correspondiente.</li>
+
+<li>Si es VGA, ajustar los tornillos laterales.</li>
+
+<li>Encender el monitor.</li>
+
+</ol>
+
+</div>
+
+</div>
+
+
+<div class="tarjeta" id="energia">
+
+<h2>Cable de Energía</h2>
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/2f/IEC_C13_power_cord.jpg">
+
+<p>
+El cable de energía permite que el computador reciba electricidad.
+</p>
+
+<button onclick="mostrar('pasosEnergia')">Ver pasos</button>
+
+<div class="ventana" id="pasosEnergia">
+
+<h3>Pasos para conectar la energía</h3>
+
+<ol>
+
+<li>Ubicar la fuente de poder del case.</li>
+
+<li>Tomar el cable de energía.</li>
+
+<li>Conectar un extremo al case.</li>
+
+<li>Conectar el otro extremo al tomacorriente.</li>
+
+<li>Presionar el botón de encendido.</li>
+
+</ol>
+
+</div>
+
+</div>
+
+
+</section>
+
+
+<section class="problemas" id="problemas">
+
+<h2>Solución de Problemas</h2>
+
+<div class="problema">
+
+<h3>El mouse no funciona</h3>
+
+<ul>
+<li>Verificar que esté conectado al puerto USB.</li>
+<li>Probar otro puerto USB.</li>
+<li>Reiniciar el computador.</li>
+<li>Probar con otro mouse.</li>
+</ul>
+
+</div>
+
+
+<div class="problema">
+
+<h3>El teclado no funciona</h3>
+
+<ul>
+<li>Revisar conexión USB.</li>
+<li>Probar otro puerto.</li>
+<li>Reiniciar el computador.</li>
+<li>Verificar que el teclado no esté dañado.</li>
+</ul>
+
+</div>
+
+
+<div class="problema">
+
+<h3>El monitor no muestra imagen</h3>
+
+<ul>
+<li>Verificar que el cable esté bien conectado.</li>
+<li>Revisar que el monitor esté encendido.</li>
+<li>Comprobar el cable HDMI o VGA.</li>
+<li>Probar otro monitor.</li>
+</ul>
+
+</div>
+
+
+<div class="problema">
+
+<h3>El computador no enciende</h3>
+
+<ul>
+<li>Revisar cable de energía.</li>
+<li>Verificar el tomacorriente.</li>
+<li>Comprobar la fuente de poder.</li>
+<li>Revisar el botón de encendido.</li>
+</ul>
+
+</div>
+
+</section>
+
+
+<footer>
+
+<p>Guía interactiva de laboratorio de computación</p>
+
+</footer>
+
+
+<script>
+
+function mostrar(id){
+
+let elemento=document.getElementById(id)
+
+if(elemento.style.display==="block"){
+elemento.style.display="none"
+}else{
+elemento.style.display="block"
+}
+
+}
+
+</script>
+
+
+</body>
+</html>
